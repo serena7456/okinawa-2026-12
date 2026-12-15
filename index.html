@@ -109,6 +109,12 @@ nav a.brand{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;color:var(-
 <div class="row"><div class="time">16:45</div><div class="time">17:20</div></div>
 <div class="meta">MM929．13:30 還車，搭接駁車回機場</div>
 </div>
+<div class="ticket">
+<div class="row"><span class="tag">凱的去程｜12/19（六）</span><span>台灣虎航</span></div>
+<div class="row"><div><div class="code">TPE</div><div class="city">桃園 T1</div></div><div class="arrow"></div><div style="text-align:right"><div class="code">OKA</div><div class="city">那霸</div></div></div>
+<div class="row"><div class="time">18:20</div><div class="time">20:40</div></div>
+<div class="meta">IT232．晚上開車到機場接</div>
+</div>
 </div>
 <p class="small">時間依近期班表整理，實際以電子機票與航空公司通知為準。沖繩比台灣快 1 小時。</p>
 </div></section>
@@ -166,7 +172,7 @@ ol.tl::before{content:"";position:absolute;left:58px;top:8px;bottom:8px;width:2p
 <ol class="tl" data-day="0"></ol>
 </div></section>
 <section class="day band" id="d1"><div class="wrap">
-<div class="dhead"><h2>12/19（六）南城</h2><p>接朋友、取車，吃海帶麵、在海邊讀書，晚餐吃漁港生魚片</p></div>
+<div class="dhead"><h2>12/19（六）南城</h2><p>早上自己取車，白天吃海帶麵、在海邊讀書，晚上回機場接凱</p></div>
 <ol class="tl" data-day="1"></ol>
 </div></section>
 <section class="day band" id="d2"><div class="wrap">
@@ -277,15 +283,17 @@ const days=[
 {t:"20:50",n:"那霸機場 抵達",d:"入境後直接走到 First Cabin，櫃台在 2 樓",m:"那覇空港 国際線ターミナル"},
 {t:"21:45",n:"ファーストキャビン那覇空港",d:"機場航廈裡的膠囊旅館，男女分樓層，宵夜跟隔天早餐在機場裡買就好",h:"入住 17:00 起，退房 10:00 前",m:"First Cabin Naha Airport"}
 ],[
-{t:"08:55",n:"凱抵達那霸",d:"只有手提行李，入境很快，退房後在入境大廳會合"},
-{t:"09:30",n:"到租車接駁站",d:"一樓出口過馬路就是レンタカー送迎バス乗り場，照租車公司的站牌等車",m:"那覇空港 レンタカー送迎バス乗り場"},
+{t:"09:30",n:"到租車接駁站",d:"First Cabin 退房後，一樓出口過馬路就是レンタカー送迎バス乗り場，照租車公司的站牌等車",m:"那覇空港 レンタカー送迎バス乗り場"},
 {t:"09:55",n:"取車：臨空豊崎営業所",d:"接駁車約 20 分鐘，取車後開往南城約 40 分鐘",m:"臨空豊崎営業所 レンタカー 豊見城市豊崎"},
 {t:"11:00",k:"海帶麵",n:"もずくそばの店 くんなとぅ",d:"在往奧武島的橋頭，海帶定食，海帶小菜可以無限續",h:"11:00–16:00（LO 15:30），不定休",m:"もずくそばの店 くんなとぅ 南城市"},
 {t:"12:30",k:"海景咖啡",n:"浜辺の茶屋",d:"坐靠窗的吧台座看書，漲潮時浪會拍到窗邊",h:"週末 8:00–19:00（LO 18:00）",m:"浜辺の茶屋 南城市玉城"},
 {t:"14:45",n:"百名海灘",d:"天然沙灘，就在住處旁，散步看海",m:"百名ビーチ 南城市"},
 {t:"15:30",n:"Airbnb 入住",d:"先放行李休息，入住時間以 Airbnb 為準",m:"Hyakuna 1222-10 Tamagusuku, Nanjo, Okinawa 901-0603"},
-{t:"16:30",k:"海鮮晚餐",n:"奧武島 いまいゆ市場",d:"生魚片、鮪魚腹肉、魚湯，在海景飲食區吃，也可以外帶回 Airbnb",h:"關門時間未確認，市場通常傍晚就收，建議先打 098-948-7632",m:"奥武島いまいゆ市場"},
-{t:"18:00",n:"回 Airbnb",d:"車程約 10 分鐘",m:"Hyakuna 1222-10 Tamagusuku, Nanjo, Okinawa 901-0603"}
+{t:"16:30",k:"海鮮晚餐",n:"奧武島 いまいゆ市場",d:"生魚片、鮪魚腹肉、魚湯，在海景飲食區吃，順便外帶一份給凱當宵夜",h:"關門時間未確認，市場通常傍晚就收，建議先打 098-948-7632",m:"奥武島いまいゆ市場"},
+{t:"18:00",n:"回 Airbnb 休息",d:"車程約 10 分鐘",m:"Hyakuna 1222-10 Tamagusuku, Nanjo, Okinawa 901-0603"},
+{t:"19:45",n:"開車去機場接凱",d:"南城到那霸機場約 40 分鐘，車停機場停車場。出門前先看 IT232 航班動態",m:"那覇空港 駐車場"},
+{t:"20:40",n:"凱抵達那霸",d:"台灣虎航 IT232，只有手提行李，大約 21:10 出來，在入境大廳會合",m:"那覇空港 国際線ターミナル"},
+{t:"22:00",n:"一起回 Airbnb",d:"約 40 分鐘",m:"Hyakuna 1222-10 Tamagusuku, Nanjo, Okinawa 901-0603"}
 ],[
 {t:"09:00",k:"海景咖啡",n:"cafe lush 〜海の家〜",d:"知念高台看海早餐，招牌是希臘優格",h:"8:00–17:00，週三公休",m:"cafe lush 海の家 南城市知念山里137"},
 {t:"10:45",k:"逛街",n:"沖縄アウトレットモール あしびなー",d:"從知念開過去約 40 分鐘，逛到中午",h:"10:00–20:00，無休",m:"沖縄アウトレットモール あしびなー"},
