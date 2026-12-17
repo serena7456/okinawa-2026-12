@@ -31,7 +31,7 @@ nav a.brand{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;color:var(-
 </style>
 <nav><div class="wrap">
 <a class="brand" href="#top">沖繩南部慢旅</a>
-<a href="#flight">航班</a><a href="#stay">住宿</a><a href="#d1">12/19 南城</a><a href="#d2">12/20 糸滿</a><a href="#d3">12/21 那霸</a><a href="#ledger">記帳</a><a href="#notes">提醒</a>
+<a href="#flight">航班</a><a href="#stay">住宿</a><a href="#weather">天氣</a><a href="#d1">12/19 那霸</a><a href="#d2">12/20 逛街</a><a href="#d3">12/21 回程</a><a href="#ledger">記帳</a><a href="#notes">提醒</a>
 </div></nav>
 
 <style>
@@ -48,7 +48,7 @@ nav a.brand{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;color:var(-
 <div class="wrap">
 <h1>沖繩南部慢旅</h1>
 <p>2026 年 12 月 18 日到 21 日，第一晚住機場，之後住南城百名，自駕慢慢晃：吃海鮮、看海讀書、逛小店。</p>
-<div class="chips"><span>12/18（五）– 12/21（一）</span><span>自駕</span><span>南城 → 糸滿 → 那霸</span></div>
+<div class="chips"><span>12/18（五）– 12/21（一）</span><span>自駕</span><span>那霸 → 逛街 → 南城</span></div>
 </div>
 <svg viewBox="0 0 1200 380" preserveAspectRatio="xMidYMax slice" aria-label="沖繩海邊插畫：太陽、海面、紅瓦屋與椰子樹">
 <defs>
@@ -166,21 +166,45 @@ ol.tl::before{content:"";position:absolute;left:58px;top:8px;bottom:8px;width:2p
 .map:hover,.map:focus-visible{background:var(--sea);color:#fff;outline:none}
 @media(max-width:560px){.sc{grid-template-columns:1fr}.map{grid-column:1;grid-row:auto;justify-self:start}ol.tl::before{left:52px}.stop{grid-template-columns:42px 20px minmax(0,1fr);gap:0 8px}}
 </style>
+<style>
+.wx{background:var(--bg)}
+.wx h2{font-size:clamp(28px,4vw,40px)}
+.wxtop{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+.wxnow{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:16px}
+.wxnow .t{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:clamp(44px,8vw,64px);line-height:1;color:var(--sea)}
+.wxnow .c{font-size:18px;font-weight:700}
+.wxnow .m{color:var(--mute);font-size:15px}
+.wxdays{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}
+.wd{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;gap:4px}
+.wd.trip{border:2px solid var(--tile)}
+.wd b{font-size:15px}
+.wd .tag{font-size:12px;font-weight:700;color:var(--tile)}
+.wd .tt{font-weight:700}
+.wd .pp{font-size:13px;color:var(--mute)}
+.wxsrc{font-size:13px;color:var(--mute);margin:12px 0 0}
+</style>
+<section class="wx band" id="weather"><div class="wrap">
+<div class="wxtop"><h2>沖繩即時天氣</h2><a class="btn" href="https://www.google.com/search?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82+%E5%A4%A9%E6%B0%97" target="_blank" rel="noopener">看詳細預報</a></div>
+<div class="wxnow" id="wxnow"><span class="m">讀取中…</span></div>
+<div class="wxdays" id="wxdays"></div>
+<p class="wxsrc">南城市一帶的天氣，資料來源 Open-Meteo，每次打開網頁自動更新；紅框是行程日。</p>
+</div></section>
+
 <main>
 <section class="day band" id="d0"><div class="wrap">
 <div class="dhead"><h2>12/18（五）抵達</h2><p>晚上落地，直接住機場裡的膠囊旅館</p></div>
 <ol class="tl" data-day="0"></ol>
 </div></section>
 <section class="day band" id="d1"><div class="wrap">
-<div class="dhead"><h2>12/19（六）南城</h2><p>早上自己取車，白天吃海帶麵、在海邊讀書，晚上回機場接凱</p></div>
+<div class="dhead"><h2>12/19（六）那霸</h2><p>早上取車、TAKAHARA 喝咖啡，白天自由逛那霸，晚上燒肉、接凱</p></div>
 <ol class="tl" data-day="1"></ol>
 </div></section>
 <section class="day band" id="d2"><div class="wrap">
-<div class="dhead"><h2>12/20（日）糸滿</h2><p>高台早餐、Outlet、漁人食堂的奶油煎魚</p></div>
+<div class="dhead"><h2>12/20（日）逛街日</h2><p>高台早餐、Outlet、PARCO CITY、魚市場，晚餐漁民食堂</p></div>
 <ol class="tl" data-day="2"></ol>
 </div></section>
 <section class="day band" id="d3"><div class="wrap">
-<div class="dhead"><h2>12/21（一）那霸</h2><p>咖啡、國際通、本部牛午餐，然後回家</p></div>
+<div class="dhead"><h2>12/21（一）南城 → 回家</h2><p>浜辺の茶屋早餐、海邊散步、沖繩麵，然後回機場</p></div>
 <ol class="tl" data-day="3"></ol>
 </div></section>
 </main>
@@ -268,9 +292,9 @@ ul.ent li.e{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 1
 <li><b>提早還車</b>接駁車遇到塞車可能要快 1 小時，14:30 才還太趕，排 13:30 還。</li>
 <li><b>漁民食堂提早到</b>晚上 18:00 開門，17:45 到現場先在等候單寫名字。週二公休。</li>
 <li><b>TAKAHARA 營業時間</b>查不到確定的開門時間，出發前看一下他們的 Instagram。</li>
-<li><b>本部牛午餐點法</b>平日午餐選「サラダセット」，只附湯和沙拉，不附白飯。</li>
+<li><b>本部牛晚餐先訂位</b>12/19 是週六晚上，人多建議先訂；點牛舌、橫膈膜、赤身，白飯可以不點。</li>
 <li><b>飯少一點</b>點餐說「ご飯少なめ」，店家就會幫你少盛一點。</li>
-<li><b>いまいゆ市場要早點到</b>魚市場通常傍晚就收、魚也可能賣完，12/19 中午先打 098-948-7632 問關門時間。</li>
+<li><b>Airbnb 晚到入住</b>12/19 大約 22:00 才到，先跟房東確認自助入住的方式。</li>
 </ul>
 </div></section>
 <footer><div class="wrap">營業時間是查詢當下的公開資訊，店家可能臨時調整，去之前再看一次 Google Maps。</div></footer>
@@ -284,28 +308,28 @@ const days=[
 {t:"21:45",n:"ファーストキャビン那覇空港",d:"機場航廈裡的膠囊旅館，男女分樓層，宵夜跟隔天早餐在機場裡買就好",h:"入住 17:00 起，退房 10:00 前",m:"First Cabin Naha Airport"}
 ],[
 {t:"09:30",n:"到租車接駁站",d:"First Cabin 退房後，一樓出口過馬路就是レンタカー送迎バス乗り場，照租車公司的站牌等車",m:"那覇空港 レンタカー送迎バス乗り場"},
-{t:"09:55",n:"取車：臨空豊崎営業所",d:"接駁車約 20 分鐘，取車後開往南城約 40 分鐘",m:"臨空豊崎営業所 レンタカー 豊見城市豊崎"},
-{t:"11:00",k:"海帶麵",n:"もずくそばの店 くんなとぅ",d:"在往奧武島的橋頭，海帶定食，海帶小菜可以無限續",h:"11:00–16:00（LO 15:30），不定休",m:"もずくそばの店 くんなとぅ 南城市"},
-{t:"12:30",k:"海景咖啡",n:"浜辺の茶屋",d:"坐靠窗的吧台座看書，漲潮時浪會拍到窗邊",h:"週末 8:00–19:00（LO 18:00）",m:"浜辺の茶屋 南城市玉城"},
-{t:"14:45",n:"百名海灘",d:"天然沙灘，就在住處旁，散步看海",m:"百名ビーチ 南城市"},
-{t:"15:30",n:"Airbnb 入住",d:"先放行李休息，入住時間以 Airbnb 為準",m:"Hyakuna 1222-10 Tamagusuku, Nanjo, Okinawa 901-0603"},
-{t:"16:30",k:"海鮮晚餐",n:"奧武島 いまいゆ市場",d:"生魚片、鮪魚腹肉、魚湯，在海景飲食區吃，順便外帶一份給凱當宵夜",h:"關門時間未確認，市場通常傍晚就收，建議先打 098-948-7632",m:"奥武島いまいゆ市場"},
-{t:"18:00",n:"回 Airbnb 休息",d:"車程約 10 分鐘",m:"Hyakuna 1222-10 Tamagusuku, Nanjo, Okinawa 901-0603"},
-{t:"19:45",n:"開車去機場接凱",d:"南城到那霸機場約 40 分鐘，車停機場停車場。出門前先看 IT232 航班動態",m:"那覇空港 駐車場"},
+{t:"09:55",n:"取車：臨空豊崎営業所",d:"接駁車約 20 分鐘，取車後開進那霸市區約 20 分鐘",m:"臨空豊崎営業所 レンタカー 豊見城市豊崎"},
+{t:"10:30",k:"咖啡",n:"TAKAHARA COFFEE ROASTERY",d:"久茂地的自家烘焙店，點單品或 Flat White，車停附近的投幣停車場",h:"營業時間待確認",m:"TAKAHARA COFFEE ROASTERY 那覇"},
+{t:"11:30",n:"那霸自由行動",d:"自己安排，想去哪就去哪"},
+{t:"18:00",k:"燒肉",n:"焼肉もとぶ牧場 那覇店",d:"週六晚上人多，建議先訂位；點牛舌、橫膈膜、赤身，白飯可以不點",h:"晚餐 17:00–22:00（LO 21:30）",m:"焼肉もとぶ牧場 那覇店"},
+{t:"20:15",n:"開車去機場接凱",d:"縣廳前開到機場約 15 分鐘，車停機場停車場。出門前先看 IT232 航班動態",m:"那覇空港 駐車場"},
 {t:"20:40",n:"凱抵達那霸",d:"台灣虎航 IT232，只有手提行李，大約 21:10 出來，在入境大廳會合",m:"那覇空港 国際線ターミナル"},
-{t:"22:00",n:"一起回 Airbnb",d:"約 40 分鐘",m:"Hyakuna 1222-10 Tamagusuku, Nanjo, Okinawa 901-0603"}
+{t:"21:15",n:"一起開回南城 Airbnb",d:"約 40 分鐘，22:00 左右入住",m:"Hyakuna 1222-10 Tamagusuku, Nanjo, Okinawa 901-0603"}
 ],[
 {t:"09:00",k:"海景咖啡",n:"cafe lush 〜海の家〜",d:"知念高台看海早餐，招牌是希臘優格",h:"8:00–17:00，週三公休",m:"cafe lush 海の家 南城市知念山里137"},
-{t:"10:45",k:"逛街",n:"沖縄アウトレットモール あしびなー",d:"從知念開過去約 40 分鐘，逛到中午",h:"10:00–20:00，無休",m:"沖縄アウトレットモール あしびなー"},
-{t:"12:45",n:"暖暮拉麵 糸滿店",d:"有免費停車場，可以加點半熟蛋",m:"暖暮 糸満店 糸満市阿波根1556-1"},
-{t:"14:30",k:"海景咖啡",n:"Cafe KOA（選配）",d:"海景露台，坐吧台座看書消磨下午",h:"9:00–19:00，無休",m:"Hawaiian Pancake cafe KOA 糸満市潮崎町"},
-{t:"17:45",k:"海鮮",n:"糸満漁民食堂",d:"開門前到先寫名字，點奶油煎魚（可選アーサーバター）",h:"晚上 18:00–22:00，週二公休",m:"糸満漁民食堂"},
-{t:"19:45",n:"回南城",d:"約 25 分鐘",m:"Hyakuna 1222-10 Tamagusuku, Nanjo, Okinawa 901-0603"}
+{t:"10:30",k:"逛街",n:"沖縄アウトレットモール あしびなー",d:"從知念開過去約 40 分鐘，逛到中午",h:"10:00–20:00，無休",m:"沖縄アウトレットモール あしびなー"},
+{t:"12:30",n:"暖暮拉麵 糸滿店",d:"有免費停車場，可以加點半熟蛋",m:"暖暮 糸満店 糸満市阿波根1556-1"},
+{t:"13:30",k:"海鮮市場",n:"道の駅いとまん お魚センター",d:"糸滿漁協直營的魚市場，現切生魚片和炸物可以邊走邊吃",h:"9:00–18:00",m:"道の駅いとまん お魚センター"},
+{t:"14:45",k:"逛街",n:"サンエー浦添西海岸 PARCO CITY",d:"從糸滿開過去約 40 分鐘，海邊的大型購物中心，約 250 間店，逛到傍晚",h:"10:00–22:00",m:"サンエー浦添西海岸 PARCO CITY"},
+{t:"17:15",n:"開回糸滿",d:"週日傍晚可能塞車，抓 40–50 分鐘"},
+{t:"18:00",k:"海鮮",n:"糸満漁民食堂",d:"到了先寫名字排隊，點奶油煎魚（可選アーサーバター）",h:"晚上 18:00–22:00，週二公休",m:"糸満漁民食堂"},
+{t:"20:00",n:"回南城",d:"約 25 分鐘",m:"Hyakuna 1222-10 Tamagusuku, Nanjo, Okinawa 901-0603"}
 ],[
-{t:"08:00",n:"退房出發",d:"行李上車，往那霸開約 40 分鐘"},
-{t:"09:00",k:"咖啡",n:"TAKAHARA COFFEE ROASTERY",d:"久茂地的自家烘焙店，點單品或 Flat White",h:"營業時間待確認",m:"TAKAHARA COFFEE ROASTERY 那覇"},
-{t:"10:00",k:"逛街",n:"國際通り",d:"順便彎進浮島通り的小工藝店",m:"国際通り 那覇"},
-{t:"11:30",k:"燒肉",n:"焼肉もとぶ牧場 那覇店",d:"一開門就進去，點不附白飯的サラダセット",h:"午餐 11:30–15:00（LO 14:00）",m:"焼肉もとぶ牧場 那覇店"},
+{t:"08:00",n:"退房",d:"行李先放上車"},
+{t:"08:15",k:"海景咖啡",n:"浜辺の茶屋",d:"最後一個早上，坐靠窗吧台座看海吃早餐",h:"平日 8:00–18:00（LO 17:00）",m:"浜辺の茶屋 南城市玉城"},
+{t:"09:45",n:"海邊散步",d:"沿著海邊走到百名海灘",m:"百名ビーチ 南城市"},
+{t:"11:00",k:"沖繩麵",n:"もずくそばの店 くんなとぅ",d:"麵條揉進海帶的沖繩麵，在往奧武島的橋頭，邊看海邊吃",h:"11:00–16:00（LO 15:30），不定休",m:"もずくそばの店 くんなとぅ 南城市"},
+{t:"12:15",n:"開往豊崎",d:"約 35 分鐘"},
 {t:"13:00",n:"加油",d:"在豊崎附近加滿再還車"},
 {t:"13:30",n:"還車：臨空豊崎営業所",d:"預約最晚 14:30，提早還比較保險，再搭接駁車回機場",m:"臨空豊崎営業所 レンタカー 豊見城市豊崎"},
 {t:"14:15",n:"那霸機場",d:"MM929 16:45 起飛",m:"那覇空港 国際線ターミナル"}
@@ -319,5 +343,21 @@ ol.innerHTML=list.map(s=>`<li class="stop${s.k?" k":""}"><time>${esc(s.t)}</time
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <script src="ledger.js"></script>
+<script>
+{
+const W=c=>c===0?"晴":c<=2?"晴時多雲":c===3?"陰":c<=48?"霧":c<=57?"毛毛雨":c<=67?"雨":c<=77?"雪":c<=82?"陣雨":"雷雨";
+const N=x=>{const v=Math.round(Number(x));return Number.isFinite(v)?v:"–"};
+const box=document.getElementById("wxnow"),wd=document.getElementById("wxdays");
+const u="https://api.open-meteo.com/v1/forecast?latitude=26.16&longitude=127.77&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FTokyo&forecast_days=7&wind_speed_unit=ms";
+const TRIP=["2026-12-18","2026-12-19","2026-12-20","2026-12-21"];
+const wk="日一二三四五六";
+fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+ const c=d.current,D=d.daily;
+ const tm=String(c.time||"").slice(11,16).replace(/[^0-9:]/g,"");
+ box.innerHTML=`<span class="t">${N(c.temperature_2m)}°C</span><span class="c">${W(Number(c.weather_code))}</span><span class="m">體感 ${N(c.apparent_temperature)}°C．風速 ${N(c.wind_speed_10m)} m/s．當地 ${tm} 更新</span>`;
+ wd.innerHTML=D.time.map((t,i)=>{const p=String(t).split("-").map(Number);if(p.length!==3||p.some(isNaN))return"";const trip=TRIP.includes(t);return `<div class="wd${trip?" trip":""}">${trip?'<span class="tag">行程日</span>':""}<b>${p[1]}/${p[2]}（${wk[new Date(p[0],p[1]-1,p[2]).getDay()]}）</b><span>${W(Number(D.weather_code[i]))}</span><span class="tt">${N(D.temperature_2m_min[i])}–${N(D.temperature_2m_max[i])}°C</span><span class="pp">降雨機率 ${N(D.precipitation_probability_max[i])}%</span></div>`}).join("");
+}).catch(()=>{box.innerHTML='<span class="m">這個畫面讀不到即時天氣，請點「看詳細預報」。</span>'});
+}
+</script>
 </body>
 </html>
